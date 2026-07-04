@@ -1,1 +1,1 @@
-example
+blankets are white
